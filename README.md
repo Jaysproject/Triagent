@@ -8,7 +8,7 @@ Triagent is a multi-mode AI analyst I built on **Microsoft Copilot Studio** and 
 
 All three modes sit on top of one governed **Microsoft Fabric** semantic model, with an AI chat that answers plain-English questions over the data.
 
-> 📺 **Demo video:** `<add your LinkedIn or YouTube link here>`
+> 📺 **Demo video:** [Watch the walkthrough on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539524125707481088/)
 
 ---
 
